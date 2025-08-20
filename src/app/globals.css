@@ -1,0 +1,29 @@
+:root {
+  --primary-color: #ff5722;    /* Food shop main color, like orange */
+  --secondary-color: #4caf50;  /* Accent color, like green */
+  --background-color: #fff8f0; /* Page background, light cream */
+  --text-color: #333333;       /* Default text color */
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
+
+:root {
+  --primary-color: #ff5722;    /* Navbar background */
+  --secondary-color: #4caf50;  /* Button hover or accent color */
+  --background-color: #fff8f0; /* Page background */
+  --text-color: #333333;       /* Text color */
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
+
+
